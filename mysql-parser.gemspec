@@ -9,6 +9,6 @@ Gem::Specification.new do |s|
   s.license     = 'Apache'
 
   s.add_development_dependency "racc", '~> 0'
-  s.add_development_dependency "rexical", '~> 0'
+  s.add_development_dependency "rexical", '~> 1.0', '>= 1.0.7'
   s.files       = Dir.glob('lib/*') + Dir.glob('bin/*') + %w(README.md)
 end
